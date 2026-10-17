@@ -1,0 +1,20 @@
+{
+  "note": "Sidekick's model catalogue: each release asset with its size and SHA-256. Mirrored into the panel's helper/download_pins.json by the catalogue (pins.py).",
+  "models": {
+    "gma-sintel-coreml": {
+      "release": "gma-sintel-coreml-v1",
+      "file": "gma-sintel-coreml-960x544-it12.mlpackage.zip",
+      "url": "https://github.com/blkpanfa/sidekick-models/releases/download/gma-sintel-coreml-v1/gma-sintel-coreml-960x544-it12.mlpackage.zip",
+      "size": 22764283,
+      "sha256": "7a98d67d70c493c71c65273ed1b8ae7d5a7118658ef9f88476bdd4b67ba66d20",
+      "unpacked": "gma_mlprogram.mlpackage (43 MB)",
+      "platform": "macos",
+      "runtime": "coreml (ML program), coremltools 9",
+      "model": "GMA, gma-sintel checkpoint, input 960x544 RGB pair, 12 update iterations, one head",
+      "used_by": "Sidekick Mesh Warp — Tracking size › Best (the DIS + GMA hybrid), helper/genengine/meshtrack.py",
+      "source": "https://github.com/zacjiang/GMA",
+      "licence": "WTFPL",
+      "credit": "Jiang, Campbell, Lu, Li, Hartley — Learning to Estimate Hidden Motions with Global Motion Aggregation (ICCV 2021)"
+    }
+  }
+}
